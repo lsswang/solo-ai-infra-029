@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibretrain"
+version = "0.1.0"
+description = "振动采集台小型 Torch 再训练与独立复核入口"
+requires-python = ">=3.11"
+dependencies = ["torch", "numpy"]
+
+[tool.setuptools.packages.find]
+include = ["vibretrain*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
